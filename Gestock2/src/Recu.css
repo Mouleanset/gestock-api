@@ -1,0 +1,84 @@
+.recu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.recu-container {
+  background: #fff;
+  width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  border: 2px solid #007bff; /* Bordure bleue */
+}
+
+.recu-title {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 20px;
+  color: #007bff;
+  font-weight: bold;
+}
+
+.recu-infos {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.recu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.recu-table th,
+.recu-table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.recu-table th {
+  background: #e9f2ff; /* Bleu clair */
+  color: #333;
+}
+
+.recu-table tbody tr:nth-child(even) {
+  background: #f8faff; /* Alternance lignes */
+}
+
+.recu-table tfoot td {
+  font-weight: bold;
+  color: #004085;
+  background: #e2e6ea;
+}
+
+.recu-actions {
+  text-align: center;
+}
+
+.btn-fermer {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-fermer:hover {
+  background: #d9363e;
+}
